@@ -1,0 +1,4 @@
+{
+  "watch": ["src"],
+  "ignore": ["auth_info/**", "*.log"]
+}
